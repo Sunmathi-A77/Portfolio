@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #1f2933;
+}
+
+/* HERO SECTION */
+.hero {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.role {
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+.subtitle {
+  margin: 15px 0 25px;
+  color: #cbd5f5;
+}
+
+.hero-buttons a {
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.primary-btn {
+  background: #38bdf8;
+  color: black;
+}
+
+.navbar {
+  background: #020617;
+  padding: 12px;
+  text-align: center;
+}
+
+.navbar a {
+  color: #cbd5f5;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.section p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.dark {
+  background: #020617;
+  color: white;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.skill-card {
+  background: #0f172a;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.project-card {
+  background: white;
+  padding: 25px;
+  width: 80%;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  margin-bottom: 10px;
+}
+
+.project-card a {
+  display: inline-block;
+  font-weight: bold;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+footer {
+  background: #020617;
+  color: #94a3b8;
+  padding: 15px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .project-card {
+    width: 95%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
